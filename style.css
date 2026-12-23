@@ -382,6 +382,14 @@ footer.site p { margin: 0; max-width: none; }
 .apply .fine { font-size: 0.8rem; line-height: 1.55; color: var(--muted); margin: 0 0 0.6rem; max-width: none; }
 .apply[data-path=student] .group-only, .apply[data-path=group] .student-only { display: none; }
 
+/* Questions and answers: open on the page, in the reading column, between the same
+   hairlines as the steps and the blog list. */
+.qa { max-width: 34rem; margin: 0 auto; text-align: left; border-bottom: 1px solid var(--rule); }
+.qa .q { border-top: 1px solid var(--rule); padding: 1.3rem 0 1.4rem; }
+.qa h3 { margin: 0 0 0.4rem; }
+.qa p { max-width: none; margin: 0; }
+.home main > .qa-beat { padding: 0 0 var(--beat); }
+
 /* the home page's line to it */
 .home main > .access-beat { padding: var(--beat) 0; }
 .access-beat .kicker { font-size: 0.66rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--muted);
