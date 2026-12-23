@@ -82,6 +82,39 @@ addEventListener('resize',sync,{passive:true});
 sync();})();</script>
 </div>
 </section>
+<section class="beat stage" aria-labelledby="h-voices">
+<div class="page">
+<h2 id="h-voices">What actors say.</h2>
+<div class="hrule" aria-hidden="true"></div>
+<div class="voices" id="voices" role="group" aria-label="Reviews from actors" tabindex="0">
+<blockquote>
+<p class="say">“It’s an app created for actors by an actor, and you can tell how much care and attention to detail the developer has baked into the app.”</p>
+<footer><span class="who">Evan Alexander Smith</span> <span class="where">Merrily We Roll Along, Broadway</span></footer>
+</blockquote>
+<blockquote>
+<p class="say">“I’m a Broadway actor… and this is my favorite new app.”</p>
+<footer><span class="who">Kelvin Moon Loh</span> <span class="where">Beetlejuice, Broadway</span></footer>
+</blockquote>
+<blockquote>
+<p class="say">“My favorite feature is that it actually listens to you and responds to your line, so you don’t feel like you have to rush just to keep up with the app.”</p>
+<footer><span class="who">A working actor in Las Vegas</span> <span class="where">App Store review</span></footer>
+</blockquote>
+<blockquote>
+<p class="say">“Helped me absolutely nail my first play! I had a lead role, no acting experience, and was ready for off-book a week early.”</p>
+<footer><span class="who">A first-time actor</span> <span class="where">App Store review</span></footer>
+</blockquote>
+</div>
+<div class="dots" id="dots"><button type="button" aria-label="Review 1 of 4"></button><button type="button" aria-label="Review 2 of 4"></button><button type="button" aria-label="Review 3 of 4"></button><button type="button" aria-label="Review 4 of 4"></button></div>
+<script>(function(){
+var v=document.getElementById('voices'), d=[].slice.call(document.getElementById('dots').children);
+function at(){ return Math.round(v.scrollLeft / v.clientWidth); }
+function mark(){ var n=at(); d.forEach(function(b,i){ if(i===n) b.setAttribute('aria-current','true'); else b.removeAttribute('aria-current'); }); }
+d.forEach(function(b,i){ b.addEventListener('click',function(){
+  v.scrollTo({left:i*v.clientWidth, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}); }); });
+v.addEventListener('scroll',mark,{passive:true}); addEventListener('resize',mark); mark();
+})();</script>
+</div>
+</section>
 <section class="beat" aria-labelledby="h-heart">
 <div class="page">
 <h2 id="h-heart">Getting off book is the hardest part of the job.</h2>
