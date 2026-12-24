@@ -421,9 +421,9 @@ footer.site p { margin: 0; max-width: none; }
   .voices::-webkit-scrollbar { display: none; }
   .voices blockquote, .voices blockquote:first-child { flex: 0 0 100%; scroll-snap-align: start; scroll-snap-stop: always;
                                                      padding: 0 0.25rem; margin: 0; border: 0; }
-  .voices .say, .voices blockquote:first-child .say { font-size: 1.4rem; line-height: 1.5; margin: 0 0 1.6rem; }
+  .voices .say, .voices blockquote:first-child .say { font-size: 1.2rem; line-height: 1.55; margin: 0 0 1.4rem; }
   .dots { display: flex; justify-content: center; margin-top: 1.6rem; }
-  .dots button { width: 2.75rem; height: 2.75rem; padding: 0; border: 0; background: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .dots button { width: 1.5rem; height: 2.75rem; padding: 0; border: 0; background: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
   .dots button::before { content: ""; display: block; width: 0.5rem; height: 0.5rem; margin: 0 auto; border: 1px solid var(--gold); border-radius: 50%; }
   .dots button[aria-current]::before { background: var(--gold); }
   .dots button:focus-visible { outline: 2px solid var(--text); }
