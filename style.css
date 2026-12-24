@@ -421,7 +421,7 @@ footer.site p { margin: 0; max-width: none; }
 .dots button::before { content: ""; display: block; width: 0.5rem; height: 0.5rem; margin: 0 auto; border: 1px solid var(--gold); border-radius: 50%; }
 .dots button[aria-current]::before { background: var(--gold); }
 .dots button:focus-visible { outline: 2px solid var(--text); }
-@media (max-width: 47.5rem) {
+@media (max-width: 40rem) { /* where the note above it changes size too */
   .voices p { margin-bottom: 1.6rem; }
   .voices .say { font-size: 1.05rem; line-height: 1.75; }
   .voices .who { font-size: 0.72rem; }
