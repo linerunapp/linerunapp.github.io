@@ -403,31 +403,30 @@ footer.site p { margin: 0; max-width: none; }
 .qa blockquote footer { margin-top: 0.5rem; font-size: 0.82rem; line-height: 1.5; color: var(--muted); }
 @media (prefers-reduced-motion: reduce) { .qa summary::after { transition: none; } }
 
-/* What actors say. Wide: the first review large, the rest in three columns under a hairline.
-   Phone: one at a time, swiped, with dots. */
-.voices { display: grid; grid-template-columns: repeat(3, 1fr); }
+/* What actors say: one review at a time at every size, swiped, with dots (Kelly, 2026-12-23). The quote is set
+   like the note from Kelly above it; the name, then the credit, in small capitals. */
+.voices { display: flex; align-items: center; max-width: 38rem; margin: 0 auto; overflow-x: auto;
+          scroll-snap-type: x mandatory; scrollbar-width: none; }
+.voices::-webkit-scrollbar { display: none; }
 .voices:focus-visible { outline: 2px solid var(--text); outline-offset: 6px; }
-.voices blockquote { margin: 0; padding: 0 1.8rem; }
-.voices p { max-width: none; margin: 0 0 1.1rem; }
+.voices blockquote { flex: 0 0 100%; scroll-snap-align: start; scroll-snap-stop: always; margin: 0; padding: 0 0.5rem; }
+.voices p { max-width: none; margin: 0 0 2rem; }
 .voices .say, .voices .who { text-wrap: balance; }
-.voices .say { font-family: "Playfair Display", Georgia, serif; font-style: normal; font-size: 1rem; line-height: 1.7; }
-.voices footer span { display: block; }
-.voices .who { font-size: 0.72rem; letter-spacing: 0.2em; text-indent: 0.2em; text-transform: uppercase; }
-.voices .where { font-size: 0.62rem; letter-spacing: 0.2em; text-indent: 0.2em; text-transform: uppercase; color: var(--muted); margin-top: 0.5rem; }
-.voices blockquote:first-child { grid-column: 1 / -1; padding: 0 0 3.6rem; margin-bottom: 2.4rem; border-bottom: 1px solid var(--rule); }
-.voices blockquote:first-child .say { font-size: 1.45rem; line-height: 1.6; max-width: 36rem; margin: 0 auto 1.6rem; }
-.dots { display: none; }
+.voices .say { font-family: "Playfair Display", Georgia, serif; font-style: normal; font-size: 1.5rem; line-height: 1.65; }
+.voices footer span { display: block; text-transform: uppercase; letter-spacing: 0.24em; text-indent: 0.24em; }
+.voices .who { font-size: 0.8rem; }
+.voices .where { font-size: 0.66rem; color: var(--muted); margin-top: 0.7rem; }
+.dots { display: flex; justify-content: center; margin-top: 2rem; }
+.dots button { width: 1.5rem; height: 2.75rem; padding: 0; border: 0; background: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.dots button::before { content: ""; display: block; width: 0.5rem; height: 0.5rem; margin: 0 auto; border: 1px solid var(--gold); border-radius: 50%; }
+.dots button[aria-current]::before { background: var(--gold); }
+.dots button:focus-visible { outline: 2px solid var(--text); }
 @media (max-width: 47.5rem) {
-  .voices { display: flex; align-items: center; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
-  .voices::-webkit-scrollbar { display: none; }
-  .voices blockquote, .voices blockquote:first-child { flex: 0 0 100%; scroll-snap-align: start; scroll-snap-stop: always;
-                                                     padding: 0 0.25rem; margin: 0; border: 0; }
-  .voices .say, .voices blockquote:first-child .say { font-size: 1.05rem; line-height: 1.7; margin: 0 0 1.4rem; }
-  .dots { display: flex; justify-content: center; margin-top: 1.6rem; }
-  .dots button { width: 1.5rem; height: 2.75rem; padding: 0; border: 0; background: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
-  .dots button::before { content: ""; display: block; width: 0.5rem; height: 0.5rem; margin: 0 auto; border: 1px solid var(--gold); border-radius: 50%; }
-  .dots button[aria-current]::before { background: var(--gold); }
-  .dots button:focus-visible { outline: 2px solid var(--text); }
+  .voices p { margin-bottom: 1.6rem; }
+  .voices .say { font-size: 1.15rem; line-height: 1.7; }
+  .voices .who { font-size: 0.72rem; }
+  .voices .where { font-size: 0.62rem; }
+  .dots { margin-top: 1.4rem; }
 }
 
 /* the home page's line to it */
