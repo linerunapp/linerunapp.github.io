@@ -405,14 +405,14 @@ footer.site p { margin: 0; max-width: none; }
 
 /* What actors say: one review at a time at every size, swiped, with dots (Kelly, 2026-12-23). The quote is set
    like the note from Kelly above it; the name, then the credit, in small capitals. */
-.voices { display: flex; align-items: center; max-width: 38rem; margin: 0 auto; overflow-x: auto;
+.voices { display: flex; align-items: center; max-width: 32rem; margin: 0 auto; overflow-x: auto;
           scroll-snap-type: x mandatory; scrollbar-width: none; }
 .voices::-webkit-scrollbar { display: none; }
 .voices:focus-visible { outline: 2px solid var(--text); outline-offset: 6px; }
 .voices blockquote { flex: 0 0 100%; scroll-snap-align: start; scroll-snap-stop: always; margin: 0; padding: 0 0.5rem; }
 .voices p { max-width: none; margin: 0 0 2rem; }
 .voices .say, .voices .who { text-wrap: balance; }
-.voices .say { font-family: "Playfair Display", Georgia, serif; font-style: normal; font-size: 1.5rem; line-height: 1.65; }
+.voices .say { font-family: "Playfair Display", Georgia, serif; font-style: normal; font-size: 1.2rem; line-height: 1.8; }
 .voices footer span { display: block; text-transform: uppercase; letter-spacing: 0.24em; text-indent: 0.24em; }
 .voices .who { font-size: 0.8rem; }
 .voices .where { font-size: 0.66rem; color: var(--muted); margin-top: 0.7rem; }
@@ -423,7 +423,7 @@ footer.site p { margin: 0; max-width: none; }
 .dots button:focus-visible { outline: 2px solid var(--text); }
 @media (max-width: 47.5rem) {
   .voices p { margin-bottom: 1.6rem; }
-  .voices .say { font-size: 1.15rem; line-height: 1.7; }
+  .voices .say { font-size: 1.05rem; line-height: 1.75; }
   .voices .who { font-size: 0.72rem; }
   .voices .where { font-size: 0.62rem; }
   .dots { margin-top: 1.4rem; }
